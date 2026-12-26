@@ -59,6 +59,7 @@ model(B1)
 예를 들어 일반 Java 코드에서는 중앙 집중하중 조건에서 처짐과 굽힘모멘트 등의 계산식을 직접 구현합니다.
 
 ```java
+#java 언어로 구현한 버전
 double L = 5.0, E = 200e9, I = 1e-5;
 double P = 10000.0, c = 0.1;
 
@@ -84,6 +85,14 @@ domainfunction beam supportRatio() {
 사용자 함수 등록 기능을 통해 작성한 함수를 저장하고 재사용할 수 있습니다. 배열, 행렬, 일반 함수 및 그래프 호출 예시는 [numerical.dsl](examples/numerical.dsl)에서 확인할 수 있습니다.
 
 ## 실행 화면
+
+**선박 2D 모델링**
+
+![Ship 모델](docs/images/ship-model.png)
+
+**파동 2D 모델링**
+
+![Wave 모델](docs/images/wave-model.png)
 
 **하중 및 지지점 위치를 조작한 보 구조물의 2D 모델**
 
